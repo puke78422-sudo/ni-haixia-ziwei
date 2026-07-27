@@ -1,0 +1,7 @@
+{
+  "name": "ni-haixia-ziwei-calc",
+  "type": "module",
+  "dependencies": {
+    "iztro": "^2"
+  }
+}
